@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "already_animated_lite"
+version = "1.0.0"
+name = "Already Animated Lite"
+tagline = "Apply the scale after animating and keep the motion"
+maintainer = "Gibunkyanon"
+type = "add-on"
+support = "https://github.com/Gibunkyanon/already-animated-lite/issues"
+tags = ["Animation", "Object", "Rigging"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Gibunkyanon"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "*.zip", ".DS_Store"]
